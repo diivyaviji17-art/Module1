@@ -12,7 +12,19 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```
+a=int(input())
+if a%2==0 and a>=25 :
+    print(f"""{a} is an Even number
+{a} is greater than or equal to 25""")
+elif a%2==0 and a<25:
+    print(f"""{a} is an Even number
+{a} is lesser than 25""")
+else:
+    print(f"{a} is NOT an Even number")
+ ```   
 
 ## Output
+<img width="1007" height="448" alt="Screenshot 2026-12-30 140959" src="https://github.com/user-attachments/assets/bdeb337f-ccc7-499e-8d9c-032b428fdb9f" />
 
 ## Result
