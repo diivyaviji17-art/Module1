@@ -28,3 +28,4 @@ else:
 <img width="1007" height="448" alt="Screenshot 2026-12-30 140959" src="https://github.com/user-attachments/assets/bdeb337f-ccc7-499e-8d9c-032b428fdb9f" />
 
 ## Result
+Thus, to check whether the given number is even or odd using if...else statements has been successfully executed.
