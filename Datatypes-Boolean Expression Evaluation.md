@@ -29,3 +29,4 @@ print(f"d: {d}")
 <img width="751" height="367" alt="Screenshot 2026-12-30 141313" src="https://github.com/user-attachments/assets/09f1d7d3-b3fc-457d-8a01-7696f99a4e69" />
 
 ## Result
+Thus, the program has been successfully execute.
